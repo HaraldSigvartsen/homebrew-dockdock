@@ -1,6 +1,6 @@
 cask "dockdock" do
-  version "2.1"
-  sha256 "d7381677dd7e7ec0404bdad6630c3717c1ac2e241e90dfa893658aca446e1e95"
+  version "2.2"
+  sha256 "34ee47f5f1e31578fef7ff9c003415bc371a9ac9fe4553f3f157dfb0d7d9bf49"
 
   url "https://github.com/HaraldSigvartsen/DockDock/releases/download/v#{version}/DockDock-#{version}.zip"
   name "DockDock"
@@ -12,6 +12,8 @@ cask "dockdock" do
     strategy :github_latest
   end
 
+  # DockDock updates itself (Check for Updates…), so brew upgrade leaves it alone.
+  auto_updates true
   depends_on arch: :arm64
   depends_on macos: :sonoma
 
