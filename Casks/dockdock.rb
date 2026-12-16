@@ -1,6 +1,6 @@
 cask "dockdock" do
-  version "3.1"
-  sha256 "925480338845245e0b62eb143218e9223f8d79848cfecc96d54416a41ffe6b82"
+  version "3.1.1"
+  sha256 "ed1950eca8c11a426ecda55ab99d65f27918330c49d70810eeb15d5094cace0b"
 
   url "https://github.com/HaraldSigvartsen/DockDock/releases/download/v#{version}/DockDock-#{version}.zip"
   name "DockDock"
